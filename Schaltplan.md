@@ -9,4 +9,4 @@
 ## Grafischer Schaltplan
 schaltplan.png
 
-> Tipp: Das Bild einfach ins Wiki hochladen und so einbinden.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/445c7807-bfd6-480f-ad22-78c21bcdaf60" />
