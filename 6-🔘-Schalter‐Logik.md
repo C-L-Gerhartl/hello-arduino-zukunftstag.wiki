@@ -1,4 +1,4 @@
-# Taster‑Logik (INPUT_PULLUP)
+# Schalter‑Logik (INPUT_PULLUP)
 
 - Nicht gedrückt → HIGH
 - Gedrückt → LOW
