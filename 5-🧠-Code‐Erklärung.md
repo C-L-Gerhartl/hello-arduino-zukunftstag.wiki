@@ -5,7 +5,7 @@
 - Pins als INPUT oder OUTPUT setzen
 
 ## loop()
-- Taster auslesen
+- Schalter auslesen
 - Je nach Zustand:
   - Licht
   - Blinken
