@@ -4,7 +4,8 @@
 - Arduino (Uno oder Nano)
 - 3× LEDs (Rot, Grün, Blau)
 - 3× Widerstände (220 Ω)
-- 2× Taster
+- 1× EIN/AUS Schalter
+- 1× EIN/AUS/EIN Schalter
 - Steckbrett
 - Jumper‑Kabel
 - USB‑Kabel
