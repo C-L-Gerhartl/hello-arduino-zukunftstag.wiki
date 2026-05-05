@@ -18,7 +18,6 @@ In diesem Projekt lernst du:
 - wie Taster funktionieren
 - wie Programme Entscheidungen treffen
 
-👉 Nutze die Seiten links im Wiki für Details zu Hardware, Code und Schaltplan.
 
 
 
